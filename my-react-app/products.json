@@ -1,0 +1,38 @@
+[
+  {
+    "brand": "Maruti Suzuki",
+    "model": "Swift VXI",
+    "year": 2023,
+    "price_in_inr": 750000
+  },
+  {
+    "brand": "Hyundai",
+    "model": "i20 Sportz",
+    "year": 2023,
+    "price_in_inr": 900000
+  },
+  {
+    "brand": "Tata",
+    "model": "Nexon XM",
+    "year": 2024,
+    "price_in_inr": 950000
+  },
+  {
+    "brand": "Mahindra",
+    "model": "XUV700 AX5",
+    "year": 2024,
+    "price_in_inr": 1800000
+  },
+  {
+    "brand": "Honda",
+    "model": "City ZX",
+    "year": 2023,
+    "price_in_inr": 1500000
+  },
+  {
+    "brand": "Toyota",
+    "model": "Innova HyCross VX",
+    "year": 2024,
+    "price_in_inr": 2800000
+  }
+]
